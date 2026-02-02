@@ -1,0 +1,26 @@
+:root { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+body { margin: 0; background: #f6f6f6; color: #111; }
+.wrap { max-width: 720px; margin: 0 auto; padding: 16px; }
+.top { display: grid; gap: 12px; }
+h1 { margin: 8px 0 0; font-size: 22px; }
+
+.dateRow { display: grid; grid-template-columns: 1fr 2fr 1fr; gap: 8px; align-items: center; }
+button { padding: 10px 12px; border: 1px solid #ddd; background: #fff; border-radius: 10px; cursor: pointer; }
+button:active { transform: translateY(1px); }
+.todayBtn { width: 120px; justify-self: start; }
+
+.dateBox { display: grid; gap: 6px; justify-items: center; }
+.dateText { font-weight: 700; }
+input[type="date"] { padding: 8px; border-radius: 10px; border: 1px solid #ddd; width: 100%; }
+
+.card { margin-top: 14px; background: #fff; border: 1px solid #e6e6e6; border-radius: 16px; padding: 16px; box-shadow: 0 1px 6px rgba(0,0,0,.04); }
+.title { font-size: 20px; font-weight: 800; }
+.artist { margin-top: 4px; color: #555; }
+.desc { line-height: 1.7; margin: 14px 0 0; white-space: pre-wrap; }
+
+.actions { margin-top: 16px; }
+.yt { display: inline-block; padding: 10px 12px; border-radius: 12px; border: 1px solid #ddd; background: #fff; text-decoration: none; color: #111; }
+.yt:hover { background: #fafafa; }
+
+.notFound { margin-top: 14px; color: #b00020; font-weight: 700; }
+.foot { margin-top: 18px; color: #666; }
